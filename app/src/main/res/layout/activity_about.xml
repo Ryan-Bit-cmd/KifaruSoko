@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".AboutActivity">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About Activity"
+        android:textAllCaps="true"
+        android:textAlignment="center"
+        android:textSize="40dp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:id="@+id/edittext"
+        android:textColor="@color/black"
+        android:gravity="top"
+        android:hint="Type your text here "
+        android:background="@color/white"/>
+
+
+<!--        put two buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+<!--            speakbutton-->
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Speack 🗣️"
+                android:id="@+id/speak"
+                android:backgroundTint="#E90606"/>
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="stop 🤫"
+                android:id="@+id/stop"
+                android:backgroundTint="#219"
+                android:layout_marginStart="20dp"/>
+
+
+
+
+
+
+
+
+        </LinearLayout>
+
+
+
+
+
+</LinearLayout>
